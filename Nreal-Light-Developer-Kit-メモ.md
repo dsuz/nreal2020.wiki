@@ -78,6 +78,7 @@ NRInput オブジェクト - NR Input コンポーネント - Emulate Virtual Di
 仮想デバイス上で左クリック
 
 # 最低限のシーンを作る
+最低限のインタラクティブなシーンとして、ボタンを配置したシーンを作ってみましょう。
 
 1. 新しいシーン (Empty) を作る
 2. NRCameraRig, NRInput プレハブを配置する
